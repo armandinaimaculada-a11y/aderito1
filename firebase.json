@@ -1,0 +1,39 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "projetu-tib",
+          "appId": "1:482627147509:android:573956dfb281f5ce8ad7bc",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "projetu-tib",
+          "configurations": {
+            "android": "1:482627147509:android:573956dfb281f5ce8ad7bc",
+            "ios": "1:482627147509:ios:c77b14625c7134668ad7bc",
+            "macos": "1:482627147509:ios:c77b14625c7134668ad7bc",
+            "web": "1:482627147509:web:ecc2c9e6825c8ec68ad7bc",
+            "windows": "1:482627147509:web:298cfe43f511d5a38ad7bc"
+          }
+        }
+      }
+    }
+  },
+  "hosting": {
+    "public": "build/web",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "rewrites": [
+      {
+        "source": "**",
+        "destination": "/index.html"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "482627147509",
+    "project_id": "projetu-tib",
+    "storage_bucket": "projetu-tib.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:482627147509:android:573956dfb281f5ce8ad7bc",
+        "android_client_info": {
+          "package_name": "com.example.tib"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCE412bPvwVXy9VTzltXRYBNICfRDDolDQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
