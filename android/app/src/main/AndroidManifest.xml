@@ -1,4 +1,4 @@
-<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package= "com.example.tib">
     <queries>
         <!-- Untuk WhatsApp -->
         <package android:name="com.whatsapp" />
