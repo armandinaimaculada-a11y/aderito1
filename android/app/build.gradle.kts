@@ -24,7 +24,7 @@ android {
     }
 
     defaultConfig {
-        manifestPlaceholders =['appAuthRedirectScheme':'com.yourapp.package']
+        manifestPlaceholders =['appAuthRedirectScheme':'com.example.tib']
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
         applicationId = "com.example.tib"
         // You can update the following values to match your application needs.
