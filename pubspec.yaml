@@ -41,18 +41,10 @@ dependencies:
   google_nav_bar: ^5.0.7
   flutter_iconpicker: ^3.3.3
   url_launcher: ^6.3.2
-  flutter_launcher_icons: "^0.14.4"
 
 dev_dependencies:
   flutter_test:
     sdk: flutter
-
-
-
-flutter_icons:
-  android: true
-  ios: true
-  image_path: "assets/icon/Real_madrid.png"
 
   # The "flutter_lints" package below contains a set of recommended lints to
   # encourage good coding practices. The lint set provided by the package is
