@@ -8,7 +8,7 @@ class AihanTitle extends StatelessWidget {
   AihanTitle({super.key, required this.aihan});
 
   Future<void> _launchWhatsApp(BuildContext context) async {
-    const phoneNumber = '67073473414'; // Nomor WhatsApp Anda
+    const phoneNumber = '67078110726'; // Nomor WhatsApp Anda
     final androidUri = Uri.parse('whatsapp://send?phone=$phoneNumber');
     final webUri = Uri.parse('https://wa.me/$phoneNumber');
 
