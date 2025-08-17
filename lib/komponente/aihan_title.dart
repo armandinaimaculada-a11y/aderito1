@@ -8,7 +8,7 @@ class AihanTitle extends StatelessWidget {
   AihanTitle({super.key, required this.aihan});
 
   Future<void> _launchWhatsApp(BuildContext context) async {
-    const phoneNumber = '67078110726'; // Nomor WhatsApp Anda
+    const phoneNumber = '67075677351';
     final androidUri = Uri.parse('whatsapp://send?phone=$phoneNumber');
     final webUri = Uri.parse('https://wa.me/$phoneNumber');
 
@@ -27,9 +27,9 @@ class AihanTitle extends StatelessWidget {
       if (!context.mounted) return;
       ScaffoldMessenger.of(context).showSnackBar(
         SnackBar(
-          content: const Text('Gagal membuka WhatsApp'),
+          content: const Text('Failed to open WhatsApp'),
           action: SnackBarAction(
-            label: 'Buka Browser',
+            label: 'Open Browser',
             onPressed: () => launchUrl(
               webUri,
               mode: LaunchMode.externalApplication,
@@ -73,7 +73,7 @@ class AihanTitle extends StatelessWidget {
             padding: const EdgeInsets.symmetric(horizontal: 25),
             child: Text(
               aihan.description,
-              style: TextStyle(color: Colors.blueGrey),
+              style: TextStyle(color: Colors.blueGrey[800]),
             ),
           ),
           Padding(
@@ -88,16 +88,17 @@ class AihanTitle extends StatelessWidget {
                       aihan.name,
                       style: const TextStyle(
                         fontWeight: FontWeight.bold,
-                        fontSize: 10,
+                        fontSize: 16,
                         color: Colors.black,
                       ),
                     ),
-                    const SizedBox(height: 3),
+                    const SizedBox(height: 6),
                     Text(
                       aihan.price,
                       style: const TextStyle(
                         color: Colors.black,
                         fontWeight: FontWeight.bold,
+                        fontSize: 14,
                       ),
                     ),
                   ],
@@ -105,40 +106,52 @@ class AihanTitle extends StatelessWidget {
                 Column(
                   children: [
                     Container(
-                      padding: const EdgeInsets.all(10),
+                      padding: const EdgeInsets.all(12),
                       decoration: BoxDecoration(
                         color: Colors.black,
                         borderRadius: BorderRadius.only(
                           topLeft: Radius.circular(9),
-                          bottomRight: Radius.circular(9)
+                          bottomRight: Radius.circular(9),
                         ),
                       ),
-                      child: const Icon(Icons.add, color: Colors.white),
+                      child: const Icon(Icons.add, color: Colors.white, size: 20),
                     ),
-                    const SizedBox(height: 10),
-                    GestureDetector(
-                      onTap: () => _launchWhatsApp(context),
-                      child: Container(
-                        padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 8),
-                        decoration: BoxDecoration(
-                          color: Colors.green,
-                          borderRadius: BorderRadius.circular(20),
+                    const SizedBox(height: 16),
+                    Row(
+                      children: [
+                        Container(
+                          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+                          decoration: BoxDecoration(
+                            color: Colors.transparent,
+                            borderRadius: const BorderRadius.only(
+                              topLeft: Radius.circular(9),
+                              bottomLeft: Radius.circular(9),
+                            ),
+                          ),
+                          child: const Text(
+                            'Contact WhatsApp',
+                            style: TextStyle(
+                              color: Colors.black,
+                              fontSize: 14,
+                            ),
+                          ),
                         ),
-                        child: const Row(
-                          mainAxisSize: MainAxisSize.min,
-                          children: [
-                            Icon(Icons.chat, color: Colors.white, size: 16),
-                            SizedBox(width: 5),
-                            Text(
-                              'Hubungi WhatsApp',
-                              style: TextStyle(
-                                color: Colors.white,
-                                fontSize: 12,
+                        const SizedBox(width: 8),
+                        GestureDetector(
+                          onTap: () => _launchWhatsApp(context),
+                          child: Container(
+                            padding: const EdgeInsets.all(12),
+                            decoration: BoxDecoration(
+                              color: Colors.black,
+                              borderRadius: const BorderRadius.only(
+                                topRight: Radius.circular(9),
+                                bottomRight: Radius.circular(9),
                               ),
                             ),
-                          ],
+                            child: const Icon(Icons.call, color: Colors.white, size: 20),
+                          ),
                         ),
-                      ),
+                      ],
                     ),
                   ],
                 ),
