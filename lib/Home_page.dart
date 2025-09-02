@@ -27,7 +27,7 @@ class HomePage extends StatelessWidget {
         child: Column(
           children: [
             // Gambar
-            Image.asset('lib/images/uchiha-restaurant.jpg', height: 400),
+            Image.asset('lib/images/seafood2.jpg', height: 400),
             SizedBox(height: 20),
 
             // TULIS ORDER DI ALHA
