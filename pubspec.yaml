@@ -53,7 +53,7 @@ dev_dependencies:
 flutter_launcher_icons:
   android: "launcher_icon"
   ios: true
-  image_path: "assets/icon/uchiha.png"
+  image_path: "assets/icon/food-chef.png"
   min_sdk_android: 21 # android min sdk min:16, default 21
 
   # The "flutter_lints" package below contains a set of recommended lints to
@@ -76,13 +76,13 @@ flutter:
 
   # To add assets to your application, add an assets section, like this:
   assets:
-      - lib/images/lottie/login1.json
+      - lib/images/lottie/login2.json
       - lib/images/icons8-google-48.png
       - lib/images/icons8-tiktok-logo-48.png
       - lib/images/icons8-facebook-logo-48.png
       - lib/images/icons8-apple-logo-48.png
       - lib/images/assets/uchiha.jpeg
-      - lib/images/seafood2.jpg
+      - lib/images/seafood1.jpg
 
   # An image asset can refer to one or more resolution-specific "variants", see
   # https://flutter.dev/to/resolution-aware-images

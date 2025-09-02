@@ -6,31 +6,31 @@ class Kard extends ChangeNotifier {
     Aihan(
       name: 'banana',
       price: '2.00',
-      imagePath: 'lib/images/seafood2.jpg',
+      imagePath: 'lib/images/seafood1.jpg',
       description: ' order agora',
     ),
     Aihan(
       name: 'durian',
       price: '2.00',
-      imagePath: 'lib/images/seafood2.jpg',
+      imagePath: 'lib/images/seafood1.jpg',
       description: ' order agora',
     ),
     Aihan(
       name: 'alpokat',
       price: '2.00',
-      imagePath: 'lib/images/seafood2.jpg',
+      imagePath: 'lib/images/seafood1.jpg',
       description: ' order agora',
     ),
     Aihan(
       name: 'semangka',
       price: '2.00',
-      imagePath: 'lib/images/seafood2.jpg',
+      imagePath: 'lib/images/seafood1.jpg',
       description: ' order agora',
     ),
     Aihan(
       name: 'nanas',
       price: '2.00',
-      imagePath: 'lib/images/seafood2.jpg',
+      imagePath: 'lib/images/seafood1.jpg',
       description: ' order agora',
     ),
   ];

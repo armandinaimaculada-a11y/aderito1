@@ -33,7 +33,7 @@ class LoginPage extends StatelessWidget {
                 //logo login ou imagen
                 SizedBox(height: 10),
             
-                Lottie.asset('lib/images/lottie/login1.json',height: 300, ),
+                Lottie.asset('lib/images/lottie/login2.json',height: 300, ),
             
                 //testu deskripsaun bele komen tuir gostu
                 Text(

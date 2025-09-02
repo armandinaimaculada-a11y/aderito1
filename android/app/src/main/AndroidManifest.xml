@@ -18,7 +18,7 @@
     </queries>
 
     <application
-        android:label="Fabrizio"
+        android:label="Maculada"
         android:name="${applicationName}"
         android:icon="@mipmap/launcher_icon">
         
